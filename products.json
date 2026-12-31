@@ -2,76 +2,183 @@
   {
     "id": "systeme",
     "name": "Systeme.io",
-    "category": "بناء المواقع والقمع البيعي",
-    "badge": "الأكثر طلباً",
-    "shortDesc": "منصة شاملة لبناء صفحات الهبوط، بيع المنتجات الرقمية، وإدارة القائمة البريدية في مكان واحد.",
-    "priceLabel": "تبدأ من 0$ (خطة مجانية)",
-    "note": "مناسب للمبتدئين",
+    "categoryKey": "websites",
+    "category_ar": "بناء المواقع والقمع البيعي",
+    "category_en": "Websites & Funnels",
+    "badge_ar": "الأكثر طلباً",
+    "badge_en": "Most Popular",
+    "shortDesc_ar": "منصة شاملة لبناء صفحات الهبوط، بيع المنتجات الرقمية، وإدارة القائمة البريدية في مكان واحد.",
+    "shortDesc_en": "All-in-one platform to build landing pages, sell digital products, and manage email lists.",
+    "priceLabel_ar": "تبدأ من 0$ (خطة مجانية)",
+    "priceLabel_en": "Starts at $0 (Free Plan)",
+    "note_ar": "مناسب للمبتدئين",
+    "note_en": "Beginner Friendly",
     "affiliateUrl": "https://systeme.io/?sa=YOUR_REF",
-    "features": [
+    "features_ar": [
       "خطة مجانية حقيقية للبدء دون بطاقة",
       "صفحات هبوط وأتمتة بريدية متكاملة",
       "سهل الربط والاستخدام بدون برمجة"
+    ],
+    "features_en": [
+      "True free plan with no credit card required",
+      "Built-in sales funnels and email automation",
+      "No-code setup and easy integrations"
     ]
   },
   {
     "id": "hostinger",
     "name": "Hostinger",
-    "category": "استضافة ودومينات",
-    "badge": "قيمة ممتازة",
-    "shortDesc": "استضافة مواقع سريعة واقتصادية مع شهادة SSL ودومين مجاني مع بعض الخطط السنوية.",
-    "priceLabel": "خطط اقتصادية شهرية",
-    "note": "سرعة واعتمادية",
+    "categoryKey": "hosting",
+    "category_ar": "استضافة ودومينات",
+    "category_en": "Hosting & Domains",
+    "badge_ar": "قيمة ممتازة",
+    "badge_en": "Best Value",
+    "shortDesc_ar": "استضافة مواقع سريعة واقتصادية مع شهادة SSL ودومين مجاني مع بعض الخطط السنوية.",
+    "shortDesc_en": "Fast, budget-friendly web hosting with SSL and a free domain on select annual plans.",
+    "priceLabel_ar": "خطط اقتصادية شهرية",
+    "priceLabel_en": "Affordable monthly plans",
+    "note_ar": "سرعة واعتمادية",
+    "note_en": "Fast & Reliable",
     "affiliateUrl": "https://www.hostinger.com/?REFERRALCODE=YOUR_REF",
-    "features": [
+    "features_ar": [
       "لوحة تحكم بسيطة ومناسبة للمبتدئين",
       "تثبيت ووردبريس بنقرة واحدة",
       "دعم فني متاح على مدار الساعة"
+    ],
+    "features_en": [
+      "Simple control panel built for beginners",
+      "One-click WordPress installation",
+      "24/7 customer support"
     ]
   },
   {
     "id": "fiverr",
     "name": "Fiverr",
-    "category": "خدمات رقمية",
-    "badge": "سوق عالمي",
-    "shortDesc": "منصة لشراء الخدمات الرقمية الجاهزة مثل تصميم الشعارات، المونتاج، الترجمة، والبرمجة.",
-    "priceLabel": "تبدأ الخدمات من 5$+",
-    "note": "خيارات متعددة",
+    "categoryKey": "services",
+    "category_ar": "خدمات رقمية",
+    "category_en": "Digital Services",
+    "badge_ar": "سوق عالمي",
+    "badge_en": "Global Marketplace",
+    "shortDesc_ar": "منصة لشراء الخدمات الرقمية الجاهزة مثل تصميم الشعارات، المونتاج، الترجمة، والبرمجة.",
+    "shortDesc_en": "Marketplace for freelance digital services including design, video editing, translation, and coding.",
+    "priceLabel_ar": "تبدأ الخدمات من 5$+",
+    "priceLabel_en": "Services from $5+",
+    "note_ar": "خيارات متعددة",
+    "note_en": "Wide Selection",
     "affiliateUrl": "https://www.fiverr.com/?affiliate=YOUR_REF",
-    "features": [
+    "features_ar": [
       "آلاف المستقلين بتقييمات واضحة",
       "دفع آمن لا يُحوّل إلا بعد الاستلام",
       "تنوع كبير في الأسعار والتخصصات"
+    ],
+    "features_en": [
+      "Thousands of vetted freelancers with clear reviews",
+      "Secure escrow payment until delivery",
+      "Flexible pricing across all niches"
     ]
   },
   {
     "id": "getresponse",
     "name": "GetResponse",
-    "category": "التسويق بالبريد",
-    "badge": "للمشاريع النامية",
-    "shortDesc": "أداة احترافية لبناء القوائم البريدية، إرسال الحملات التلقائية، وصفحات الهبوط.",
-    "priceLabel": "فترة تجربة / خطة مجانية",
-    "note": "أتمتة متقدمة",
+    "categoryKey": "email",
+    "category_ar": "التسويق بالبريد",
+    "category_en": "Email Marketing",
+    "badge_ar": "للمشاريع النامية",
+    "badge_en": "For Growing Teams",
+    "shortDesc_ar": "أداة احترافية لبناء القوائم البريدية، إرسال الحملات التلقائية، وصفحات الهبوط.",
+    "shortDesc_en": "Professional tool for growing email lists, automated campaigns, and landing pages.",
+    "priceLabel_ar": "فترة تجربة / خطة مجانية",
+    "priceLabel_en": "Free plan / Trial available",
+    "note_ar": "أتمتة متقدمة",
+    "note_en": "Advanced Automation",
     "affiliateUrl": "https://www.getresponse.com/?a=YOUR_REF",
-    "features": [
+    "features_ar": [
       "قوالب بريد إلكتروني جاهزة ومتجاوبة",
       "تقسيم الجمهور وتتبع معدلات الفتح والنقر",
       "تكامل سهل مع أغلب منصات التجارة"
+    ],
+    "features_en": [
+      "Responsive ready-made email templates",
+      "Audience segmentation and click tracking",
+      "Easy integrations with e-commerce tools"
     ]
   },
   {
     "id": "pictory",
     "name": "Pictory AI",
-    "category": "الذكاء الاصطناعي والفيديو",
-    "badge": "صنّاع المحتوى",
-    "shortDesc": "تحويل المقالات أو النصوص القصيرة إلى فيديوهات احترافية جاهزة للنشر على يوتيوب وتيك توك.",
-    "priceLabel": "تجربة مجانية متاحة",
-    "note": "توفير وقت المونتاج",
+    "categoryKey": "ai_video",
+    "category_ar": "الذكاء الاصطناعي والفيديو",
+    "category_en": "AI & Video",
+    "badge_ar": "صنّاع المحتوى",
+    "badge_en": "For Creators",
+    "shortDesc_ar": "تحويل المقالات أو النصوص القصيرة إلى فيديوهات احترافية جاهزة للنشر على يوتيوب وتيك توك.",
+    "shortDesc_en": "Turn scripts or articles into engaging videos ready for YouTube and TikTok.",
+    "priceLabel_ar": "تجربة مجانية متاحة",
+    "priceLabel_en": "Free trial available",
+    "note_ar": "توفير وقت المونتاج",
+    "note_en": "Saves Editing Time",
     "affiliateUrl": "https://pictory.ai/?ref=YOUR_REF",
-    "features": [
+    "features_ar": [
       "توليد فيديو من نص خلال دقائق",
       "إضافة ترجمة نصية تلقائية للفيديو",
       "مكتبة مدمجة من المقاطع والموسيقى"
+    ],
+    "features_en": [
+      "Generate videos from text in minutes",
+      "Automatic captions and subtitles",
+      "Built-in stock footage and music library"
+    ]
+  },
+  {
+    "id": "make-agent",
+    "name": "Make (AI Agents & Automation)",
+    "categoryKey": "ai_agents",
+    "category_ar": "وكلاء الذكاء الاصطناعي",
+    "category_en": "AI Agents",
+    "badge_ar": "أتمتة ذكية",
+    "badge_en": "Smart Automation",
+    "shortDesc_ar": "منصة لبناء وكلاء ذكاء اصطناعي وسير عمل آلي يربط البريد والتطبيقات والمهام اليومية.",
+    "shortDesc_en": "Build AI agents and automated workflows connecting your email, apps, and daily tasks.",
+    "priceLabel_ar": "خطة مجانية + اشتراكات",
+    "priceLabel_en": "Free plan + Paid tiers",
+    "note_ar": "مرتبط بعدد العمليات",
+    "note_en": "Usage-based credits",
+    "affiliateUrl": "https://www.make.com/?pc=YOUR_REF",
+    "features_ar": [
+      "تنفيذ مهام متعددة الخطوات تلقائياً",
+      "ربط مرئي بدون برمجة مع مئات التطبيقات",
+      "توفير ساعات العمل اليدوي المتكرر"
+    ],
+    "features_en": [
+      "Multi-step autonomous workflow execution",
+      "Visual no-code builder with hundreds of apps",
+      "Eliminates repetitive manual tasks"
+    ]
+  },
+  {
+    "id": "n8n-agent",
+    "name": "n8n AI Workflows",
+    "categoryKey": "ai_agents",
+    "category_ar": "وكلاء الذكاء الاصطناعي",
+    "category_en": "AI Agents",
+    "badge_ar": "مرونة عالية",
+    "badge_en": "Highly Flexible",
+    "shortDesc_ar": "أداة متقدمة لبناء وكلاء AI مخصصين لخدمة العملاء، فرز الرسائل، وأتمتة البيانات.",
+    "shortDesc_en": "Advanced platform to create custom AI agents for support, inbox triage, and data automation.",
+    "priceLabel_ar": "استضافة ذاتية أو سحابية",
+    "priceLabel_en": "Self-hosted or Cloud",
+    "note_ar": "مرن للمشاريع التقنية",
+    "note_en": "Great for tech builders",
+    "affiliateUrl": "https://n8n.io/?ref=YOUR_REF",
+    "features_ar": [
+      "دعم كامل لربط نماذج الذكاء الاصطناعي",
+      "تحكم عالٍ في البيانات وسير العمل",
+      "قوالب جاهزة لبناء الوكلاء بسرعة"
+    ],
+    "features_en": [
+      "Native AI model and tool integrations",
+      "Full control over data and workflows",
+      "Ready-made templates to launch agents fast"
     ]
   }
 ]

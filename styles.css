@@ -18,13 +18,17 @@
 }
 
 body {
-  font-family: "Cairo", system-ui, -apple-system, sans-serif;
+  font-family: "Cairo", "Inter", system-ui, -apple-system, sans-serif;
   background: radial-gradient(circle at top right, #16213e 0%, var(--bg) 60%);
   color: var(--text);
   min-height: 100vh;
   line-height: 1.6;
   overflow-x: hidden;
   position: relative;
+}
+
+html[lang="en"] body {
+  font-family: "Inter", "Cairo", system-ui, -apple-system, sans-serif;
 }
 
 .bg-orb {
@@ -80,6 +84,13 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  flex-wrap: wrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .brand {
@@ -107,18 +118,28 @@ body {
   color: var(--muted);
 }
 
-.nav-link {
+.nav-link,
+.lang-btn {
   color: var(--text);
   text-decoration: none;
   font-size: 0.88rem;
+  font-family: inherit;
   padding: 8px 14px;
   border-radius: 10px;
   background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border);
+  cursor: pointer;
   transition: background 0.2s;
   white-space: nowrap;
 }
 
-.nav-link:hover {
+.lang-btn {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.nav-link:hover,
+.lang-btn:hover {
   background: rgba(255, 255, 255, 0.16);
 }
 
@@ -378,6 +399,11 @@ body {
   border-radius: 50%;
   font-size: 1.3rem;
   cursor: pointer;
+}
+
+html[dir="ltr"] .close-btn {
+  left: auto;
+  right: 14px;
 }
 
 .modal-card h3 {

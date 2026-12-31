@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>دليل الأدوات الرقمية — مختارات SaaS والحلول الذكية</title>
+  <title>دليل الأدوات الرقمية — مختارات SaaS ووكلاء الذكاء الاصطناعي</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -18,26 +18,29 @@
       <div class="brand">
         <span class="brand-badge">Pro</span>
         <div>
-          <h1>مختارات رقمية</h1>
-          <p class="subtitle">أفضل أدوات SaaS والحلول الرقمية للعمل أونلاين</p>
+          <h1 id="brandTitle">مختارات رقمية</h1>
+          <p class="subtitle" id="brandSubtitle">أفضل أدوات SaaS ووكلاء الذكاء الاصطناعي للعمل أونلاين</p>
         </div>
       </div>
-      <a href="#disclosure" class="nav-link">شفافية الروابط</a>
+      <div class="header-actions">
+        <button id="langToggle" class="lang-btn" aria-label="Switch language">EN</button>
+        <a href="#disclosure" class="nav-link" id="navDisclosure">شفافية الروابط</a>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section class="hero glass">
-      <h2>أدوات مجرّبة تختصر وقتك وتبني مشروعك</h2>
-      <p>
-        جمعنا لك أقوى برامج الاستضافة، التصميم، التسويق، والأتمتة في مكان واحد.
+      <h2 id="heroTitle">أدوات مجرّبة تختصر وقتك وتبني مشروعك</h2>
+      <p id="heroDesc">
+        جمعنا لك أقوى برامج الاستضافة، التصميم، التسويق، ووكلاء الذكاء الاصطناعي في مكان واحد.
         اختر الفئة المناسبة لاحتياجك وانتقل مباشرة للعرض الرسمي.
       </p>
       <div class="controls">
         <input
           type="search"
           id="searchInput"
-          placeholder="ابحث عن أداة أو فئة (مثال: استضافة، فيديو، بريد)..."
+          placeholder="ابحث عن أداة أو فئة (مثال: استضافة، فيديو، وكلاء)..."
           aria-label="بحث في المنتجات"
         />
         <div class="filters" id="categoryFilters"></div>
@@ -46,7 +49,7 @@
 
     <section class="products-section">
       <div class="section-head">
-        <h3>الأدوات الموصى بها</h3>
+        <h3 id="sectionTitle">الأدوات الموصى بها</h3>
         <span id="resultsCount" class="count-badge">0 أداة</span>
       </div>
       <div id="productsGrid" class="products-grid"></div>
@@ -56,8 +59,8 @@
     </section>
 
     <section id="disclosure" class="disclosure glass">
-      <h4>إفصاح الشفافية (Affiliate Disclosure)</h4>
-      <p>
+      <h4 id="disclosureTitle">إفصاح الشفافية (Affiliate Disclosure)</h4>
+      <p id="disclosureText">
         بعض الروابط الموجودة في هذا الموقع هي روابط عمولة. عند اشتراكك أو شرائك
         من خلالها، قد نحصل على عمولة بسيطة <strong>دون أي تكلفة إضافية عليك</strong>.
         نحن نختار فقط الأدوات التي تقدم قيمة حقيقية.
@@ -66,7 +69,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>© <span id="year"></span> مختارات رقمية — جميع الحقوق محفوظة.</p>
+    <p id="footerText">© <span id="year"></span> مختارات رقمية — جميع الحقوق محفوظة.</p>
   </footer>
 
   <!-- نافذة تفاصيل المنتج -->
