@@ -13,7 +13,7 @@
     "priceLabel_en": "Starts at $0 (Free Plan)",
     "note_ar": "مناسب للمبتدئين",
     "note_en": "Beginner Friendly",
-    "affiliateUrl": "https://systeme.io/?sa=YOUR_REF",
+    "affiliateUrl": "./systeme.html",
     "features_ar": [
       "خطة مجانية حقيقية للبدء دون بطاقة",
       "صفحات هبوط وأتمتة بريدية متكاملة",
@@ -39,7 +39,7 @@
     "priceLabel_en": "Affordable monthly plans",
     "note_ar": "سرعة واعتمادية",
     "note_en": "Fast & Reliable",
-    "affiliateUrl": "https://www.hostinger.com/?REFERRALCODE=YOUR_REF",
+    "affiliateUrl": "./hostinger.html",
     "features_ar": [
       "لوحة تحكم بسيطة ومناسبة للمبتدئين",
       "تثبيت ووردبريس بنقرة واحدة",
@@ -65,7 +65,7 @@
     "priceLabel_en": "Services from $5+",
     "note_ar": "خيارات متعددة",
     "note_en": "Wide Selection",
-    "affiliateUrl": "https://www.fiverr.com/?affiliate=YOUR_REF",
+    "affiliateUrl": "./fiverr.html",
     "features_ar": [
       "آلاف المستقلين بتقييمات واضحة",
       "دفع آمن لا يُحوّل إلا بعد الاستلام",
@@ -91,7 +91,7 @@
     "priceLabel_en": "Free plan / Trial available",
     "note_ar": "أتمتة متقدمة",
     "note_en": "Advanced Automation",
-    "affiliateUrl": "https://www.getresponse.com/?a=YOUR_REF",
+    "affiliateUrl": "./getresponse.html",
     "features_ar": [
       "قوالب بريد إلكتروني جاهزة ومتجاوبة",
       "تقسيم الجمهور وتتبع معدلات الفتح والنقر",
@@ -117,7 +117,7 @@
     "priceLabel_en": "Free trial available",
     "note_ar": "توفير وقت المونتاج",
     "note_en": "Saves Editing Time",
-    "affiliateUrl": "https://pictory.ai/?ref=YOUR_REF",
+    "affiliateUrl": "./pictory.html",
     "features_ar": [
       "توليد فيديو من نص خلال دقائق",
       "إضافة ترجمة نصية تلقائية للفيديو",
@@ -143,7 +143,7 @@
     "priceLabel_en": "Free plan + Paid tiers",
     "note_ar": "مرتبط بعدد العمليات",
     "note_en": "Usage-based credits",
-    "affiliateUrl": "https://www.make.com/?pc=YOUR_REF",
+    "affiliateUrl": "./make-agent.html",
     "features_ar": [
       "تنفيذ مهام متعددة الخطوات تلقائياً",
       "ربط مرئي بدون برمجة مع مئات التطبيقات",
@@ -169,7 +169,7 @@
     "priceLabel_en": "Self-hosted or Cloud",
     "note_ar": "مرن للمشاريع التقنية",
     "note_en": "Great for tech builders",
-    "affiliateUrl": "https://n8n.io/?ref=YOUR_REF",
+    "affiliateUrl": "./n8n-agent.html",
     "features_ar": [
       "دعم كامل لربط نماذج الذكاء الاصطناعي",
       "تحكم عالٍ في البيانات وسير العمل",
